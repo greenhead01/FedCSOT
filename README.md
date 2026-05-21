@@ -75,7 +75,7 @@ python fedcsot/FedCSOT.py \
   --data-name cifar100 \
   --data-path ./data \
   --num-nodes 100 \
-  --fraction 1.0 \
+  --fraction 0.1 \
   --num-rounds 500 \
   --batch-size 64 \
   --model-names resnet18 mobilenetv2 shufflenetv2 squeezenet
