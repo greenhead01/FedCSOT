@@ -1,6 +1,6 @@
 # FedCSOT
 
-Implementation of FedCSOT for model-heterogeneous personalized federated learning.
+Code implementation for model-heterogeneous personalized federated learning via channel semantic optimal transport.
 
 ## Repository Structure
 
